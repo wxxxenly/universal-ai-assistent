@@ -1,0 +1,449 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Universal AI Assistant — открытая модульная платформа персонального ИИ. Локально, расширяемо, независимо от модели и вендора.">
+  <meta name="theme-color" content="#f4f1e8">
+  <title>Universal AI Assistant — открытая платформа персонального ИИ</title>
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+
+  <div class="loader" aria-hidden="true">
+    <div class="loader__inner">
+      <svg class="loader__mark" viewBox="0 0 512 512" role="presentation">
+        <rect class="loader__square loader__square--1" x="92.6" y="92.6" width="137.6" height="137.6"/>
+        <rect class="loader__square loader__square--2" x="281.8" y="92.6" width="137.6" height="137.6"/>
+        <rect class="loader__square loader__square--3" x="92.6" y="281.8" width="137.6" height="137.6"/>
+        <rect class="loader__square loader__square--4" x="281.8" y="281.8" width="137.6" height="137.6"/>
+      </svg>
+      <span class="loader__label">Universal AI Assistant</span>
+    </div>
+  </div>
+
+  <header class="masthead">
+    <div class="wrap masthead__inner">
+      <a class="brand" href="#top" aria-label="Наверх">
+        <img class="brand__mark" src="logo.svg" alt="" width="42" height="42">
+        <span class="masthead__title">Universal AI Assistant</span>
+      </a>
+      <span class="masthead__issue">Выпуск 01 / 2026 · открытый проект</span>
+    </div>
+    <nav class="wrap nav" aria-label="Основная навигация">
+      <a href="#manifesto">Манифест</a>
+      <a href="#device">Устройство</a>
+      <a href="#modes">Режимы</a>
+      <a href="#scenario">Сценарий</a>
+      <a href="#security">Безопасность</a>
+      <a href="#compatibility">Совместимость</a>
+      <a href="#roadmap">Порядок работ</a>
+      <a href="#faq">Вопросы</a>
+      <a href="#join">Участие</a>
+      <span class="nav__status">Статус: концепция</span>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="wrap hero" aria-labelledby="hero-title">
+      <div class="hero__text">
+        <p class="eyebrow">Платформа / Открытое ядро / Персональный ИИ</p>
+        <h1 id="hero-title">Ассистент,<br> который <em>принадлежит вам</em>.</h1>
+        <p class="lede">Universal AI Assistant — открытая модульная платформа для управления компьютером, устройствами и сервисами голосом или текстом. Не готовый помощник с фиксированным набором команд, а ядро, которое вы настраиваете под себя.</p>
+        <p class="hero__note">Аналогия простая: не Windows, а Linux. Не сервис, у которого вы гость, а инструмент, у которого вы владелец.</p>
+        <div class="hero__actions">
+          <a class="action" href="#device">Посмотреть устройство <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+
+      <aside class="hero__aside" aria-label="Краткие сведения о проекте">
+        <h2 class="aside__title">Краткие сведения</h2>
+        <dl class="spec">
+          <div><dt>Тип</dt><dd>открытая платформа</dd></div>
+          <div><dt>Ядро</dt><dd>не зависит от модели ИИ</dd></div>
+          <div><dt>Ввод</dt><dd>голос и естественный текст</dd></div>
+          <div><dt>Режимы</dt><dd>локальный / облачный / гибридный</dd></div>
+          <div><dt>Расширения</dt><dd>плагины и открытый SDK</dd></div>
+          <div><dt>Модель</dt><dd>Open Core</dd></div>
+        </dl>
+        <p class="aside__note"><span>На полях</span>Если модель, интерфейс или сценарий не подходит — вы меняете модуль, а не привыкаете к ограничению.</p>
+      </aside>
+    </section>
+
+    <section id="manifesto" class="section wrap" aria-labelledby="manifesto-title">
+      <div class="section-head">
+        <p class="section-num">01</p>
+        <div>
+          <h2 id="manifesto-title">Манифест</h2>
+          <p class="section-intro">Закрытые экосистемы дают готовый продукт с заранее определёнными границами. Здесь границы задаёт пользователь.</p>
+        </div>
+      </div>
+
+      <div class="theses">
+        <article class="thesis">
+          <p class="thesis__num">01 / Открытость</p>
+          <h3>Код и интерфейсы доступны</h3>
+          <p>Базовая версия бесплатна и может быть развёрнута самостоятельно. Ядро и способы взаимодействия открыты для сообщества.</p>
+        </article>
+        <article class="thesis">
+          <p class="thesis__num">02 / Независимость</p>
+          <h3>Ни одной точки привязки</h3>
+          <p>Ассистент не привязан к одному вендору, операционной системе или поставщику моделей. Модули можно заменять.</p>
+        </article>
+        <article class="thesis">
+          <p class="thesis__num">03 / Расширяемость</p>
+          <h3>Плагины вместо просьб</h3>
+          <p>Нужная интеграция добавляется расширением без изменения ядра: мессенджер, браузер, календарь, IDE или свой сценарий.</p>
+        </article>
+        <article class="thesis">
+          <p class="thesis__num">04 / Приватность</p>
+          <h3>Данные остаются у вас</h3>
+          <p>Локальные модели, минимальные разрешения, изоляция плагинов и журнал действий. Конфиденциальное хранится локально.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="device" class="section wrap" aria-labelledby="device-title">
+      <div class="section-head">
+        <p class="section-num">02</p>
+        <div>
+          <h2 id="device-title">Устройство</h2>
+          <p class="section-intro">Семь независимых подсистем. Интеллект отделён от модели, модель — от интерфейса, интерфейс — от устройств.</p>
+        </div>
+      </div>
+
+      <div class="schematic" role="img" aria-label="Схема архитектуры: голосовой интерфейс, движок автоматизации и система плагинов связаны через шину событий с ядром ИИ; ниже расположены память и контекст, слой интеграции устройств и слой безопасности.">
+        <div class="schematic__row">
+          <div class="block"><b>Voice Interface</b><span>распознавание и синтез речи</span></div>
+          <div class="block"><b>Automation Engine</b><span>сценарии, события, расписание</span></div>
+          <div class="block"><b>Plugin System</b><span>установка и изоляция расширений</span></div>
+        </div>
+        <p class="schematic__bus"><span>шина событий · REST / WebSocket / MQTT</span></p>
+        <div class="schematic__row">
+          <div class="block block--core"><b>AI Core</b><span>контекст, планирование, принятие решений</span></div>
+        </div>
+        <p class="schematic__bus"><span>разрешения · журнал · подтверждения</span></p>
+        <div class="schematic__row">
+          <div class="block"><b>Memory &amp; Context</b><span>долговременная память пользователя</span></div>
+          <div class="block"><b>Device Layer</b><span>адаптеры ОС, Home Assistant, Matter</span></div>
+          <div class="block"><b>Security Layer</b><span>права доступа и контроль действий</span></div>
+        </div>
+      </div>
+      <p class="figure-caption">Рис. 1. Модульная архитектура. Замена одного блока не требует переделки остальных.</p>
+
+      <div class="table-wrap">
+        <table class="data-table data-table--modules">
+          <thead>
+            <tr><th scope="col">№</th><th scope="col">Модуль</th><th scope="col">Назначение</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>01</td><td>AI Core</td><td>Интерпретация запросов, работа с моделями, анализ контекста и планирование действий.</td></tr>
+            <tr><td>02</td><td>Voice Interface</td><td>Speech-to-Text, Text-to-Speech и обработка голосовых команд.</td></tr>
+            <tr><td>03</td><td>Automation Engine</td><td>Последовательности действий, события, планирование задач и связь модулей.</td></tr>
+            <tr><td>04</td><td>Device Integration Layer</td><td>Взаимодействие с ОС и устройствами через адаптеры, API и протоколы.</td></tr>
+            <tr><td>05</td><td>Plugin System</td><td>Установка, настройка, обновление и выполнение сторонних расширений.</td></tr>
+            <tr><td>06</td><td>Memory and Context</td><td>История взаимодействия, настройки и персонализация.</td></tr>
+            <tr><td>07</td><td>Security Layer</td><td>Разграничение прав, изоляция плагинов, журналирование и защита данных.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="modes" class="section wrap" aria-labelledby="modes-title">
+      <div class="section-head">
+        <p class="section-num">03</p>
+        <div>
+          <h2 id="modes-title">Три режима одной платформы</h2>
+          <p class="section-intro">Модель выбирается под задачу и оборудование, а не навязывается архитектурой.</p>
+        </div>
+      </div>
+
+      <div class="modes">
+        <article>
+          <h3>Локальный</h3>
+          <p class="modes__where">Ваш компьютер или сервер</p>
+          <p>Модели работают на вашем оборудовании. Полный контроль над данными и минимальная зависимость от сторонних сервисов.</p>
+          <p class="modes__tag">Ollama · llama.cpp</p>
+        </article>
+        <article>
+          <h3>Облачный</h3>
+          <p class="modes__where">Внешние API</p>
+          <p>Вычислительные ресурсы и модели там, где задача требует большей мощности, чем доступна локально.</p>
+          <p class="modes__tag">внешние провайдеры моделей</p>
+        </article>
+        <article>
+          <h3>Гибридный</h3>
+          <p class="modes__where">Оба контура одновременно</p>
+          <p>Обычные задачи решаются локально, сложные — облаком. Выбор контура зависит от типа запроса.</p>
+          <p class="modes__tag">переключение по типу задачи</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="scenario" class="section wrap" aria-labelledby="scenario-title">
+      <div class="section-head">
+        <p class="section-num">04</p>
+        <div>
+          <h2 id="scenario-title">Один сценарий целиком</h2>
+          <p class="section-intro">Фраза на естественном языке превращается в последовательность разрешённых действий. Шаг можно исключить, а опасное действие — подтвердить.</p>
+        </div>
+      </div>
+
+      <div class="scenario">
+        <div class="scenario__prompt">
+          <span class="scenario__label">Команда пользователя</span>
+          <p>«Я ухожу из дома»</p>
+        </div>
+        <ol class="scenario__log">
+          <li>
+            <span class="scenario__step">01</span>
+            <span class="scenario__action">light.off("весь дом")</span>
+            <span class="scenario__result">свет выключен</span>
+          </li>
+          <li>
+            <span class="scenario__step">02</span>
+            <span class="scenario__action">climate.set(eco)</span>
+            <span class="scenario__result">климат в эконом-режиме</span>
+          </li>
+          <li>
+            <span class="scenario__step">03</span>
+            <span class="scenario__action">sensors.check(doors, windows)</span>
+            <span class="scenario__result">окна и двери проверены</span>
+          </li>
+          <li>
+            <span class="scenario__step">04</span>
+            <span class="scenario__action">mode.set(absent)</span>
+            <span class="scenario__result">режим «никого нет»</span>
+          </li>
+          <li>
+            <span class="scenario__step">05</span>
+            <span class="scenario__action">log.write("away", result)</span>
+            <span class="scenario__result">сценарий записан в журнал</span>
+          </li>
+        </ol>
+        <p class="scenario__foot">Запуск — голосом, по расписанию, по событию датчика или по условию. Порядок шагов и права на каждый из них задаёт пользователь.</p>
+      </div>
+      <p class="figure-caption">Листинг 1. Пример сценария автоматизации. Псевдокод показан для иллюстрации порядка шагов.</p>
+    </section>
+
+    <section id="security" class="section wrap" aria-labelledby="security-title">
+      <div class="section-head">
+        <p class="section-num">05</p>
+        <div>
+          <h2 id="security-title">Политика безопасности</h2>
+          <p class="section-intro">У ассистента будут доступ к системе, личным данным и устройствам. Поэтому права выдаются минимальными, а каждое действие остаётся проверяемым.</p>
+        </div>
+      </div>
+
+      <div class="policy">
+        <article class="policy__item">
+          <p class="policy__num">01</p>
+          <div><h3>Минимальные разрешения</h3><p>Модуль получает только те права, которые нужны для его задачи. Лишние разрешения не выдаются «на всякий случай».</p></div>
+        </article>
+        <article class="policy__item">
+          <p class="policy__num">02</p>
+          <div><h3>Изоляция расширений</h3><p>Сторонние плагины работают отдельно от ядра и не наследуют его доступ к системе.</p></div>
+        </article>
+        <article class="policy__item">
+          <p class="policy__num">03</p>
+          <div><h3>Защита каналов</h3><p>Передача данных между модулями и устройствами защищена, чтобы удалённое взаимодействие не стало слабым местом.</p></div>
+        </article>
+        <article class="policy__item">
+          <p class="policy__num">04</p>
+          <div><h3>Локальное хранение</h3><p>Конфиденциальная информация остаётся на устройстве пользователя и не уходит в облако без его выбора.</p></div>
+        </article>
+        <article class="policy__item">
+          <p class="policy__num">05</p>
+          <div><h3>Журнал и подтверждения</h3><p>Потенциально опасные действия требуют подтверждения, а выполненные операции попадают в журнал.</p></div>
+        </article>
+        <article class="policy__item">
+          <p class="policy__num">06</p>
+          <div><h3>Отзыв прав</h3><p>Любое разрешение можно отозвать, а интеграцию — отключить без переустановки платформы.</p></div>
+        </article>
+        <article class="policy__item policy__item--wide">
+          <p class="policy__num">07</p>
+          <div><h3>Модель не является источником прав</h3><p>Ответ языковой модели или запрос из плагина никогда сам по себе не даёт разрешения на действие. Права определяет пользователь, а не генерация текста.</p></div>
+        </article>
+      </div>
+
+      <p class="policy__disclaimer"><span>Важно</span>Это требования к архитектуре, а не сертификация и не гарантия безопасности. Документ описывает намерения проекта; оценивать реализацию нужно после появления кода и независимого аудита.</p>
+    </section>
+
+    <section id="compatibility" class="section wrap" aria-labelledby="compatibility-title">
+      <div class="section-head">
+        <p class="section-num">06</p>
+        <div>
+          <h2 id="compatibility-title">Совместимость</h2>
+          <p class="section-intro">Предварительный перечень платформ и технологий. Список расширяется по мере разработки.</p>
+        </div>
+      </div>
+
+      <div class="cols-3">
+        <div class="col">
+          <h3>Операционные системы</h3>
+          <ul class="plain-list">
+            <li>Windows</li>
+            <li>Linux</li>
+            <li>macOS</li>
+            <li>Android</li>
+            <li>iOS — в рамках системных API</li>
+          </ul>
+        </div>
+        <div class="col">
+          <h3>Протоколы и системы</h3>
+          <ul class="plain-list">
+            <li>MQTT</li>
+            <li>Matter</li>
+            <li>Home Assistant</li>
+            <li>REST API</li>
+            <li>WebSocket</li>
+          </ul>
+        </div>
+        <div class="col">
+          <h3>Технологический стек</h3>
+          <ul class="plain-list">
+            <li>Python, FastAPI</li>
+            <li>Vue 3, Tauri, Flutter</li>
+            <li>Whisper, Piper</li>
+            <li>PyTorch, Transformers</li>
+            <li>PostgreSQL, SQLite, Redis</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="roadmap" class="section wrap" aria-labelledby="roadmap-title">
+      <div class="section-head">
+        <p class="section-num">07</p>
+        <div>
+          <h2 id="roadmap-title">Порядок работ</h2>
+          <p class="section-intro">Шесть этапов: от рабочего desktop-приложения до кросс-платформенной экосистемы.</p>
+        </div>
+      </div>
+
+      <ol class="roadmap">
+        <li>
+          <span class="roadmap__num">01</span>
+          <div><h3>Базовый Desktop Assistant</h3><p>Windows и Linux, голосовой и текстовый интерфейс, подключение LLM, системные команды.</p></div>
+          <span class="roadmap__state">запланировано</span>
+        </li>
+        <li>
+          <span class="roadmap__num">02</span>
+          <div><h3>Automation Engine</h3><p>Сценарии и последовательное выполнение действий по команде, событию или расписанию.</p></div>
+          <span class="roadmap__state">запланировано</span>
+        </li>
+        <li>
+          <span class="roadmap__num">03</span>
+          <div><h3>Plugin System</h3><p>Открытый API, SDK и документация для сторонних расширений.</p></div>
+          <span class="roadmap__state">запланировано</span>
+        </li>
+        <li>
+          <span class="roadmap__num">04</span>
+          <div><h3>Smart Home Integration</h3><p>Home Assistant, MQTT, Matter и другие системы управления устройствами.</p></div>
+          <span class="roadmap__state">запланировано</span>
+        </li>
+        <li>
+          <span class="roadmap__num">05</span>
+          <div><h3>Personal AI</h3><p>Долговременная память, персонализация и адаптация под привычки пользователя.</p></div>
+          <span class="roadmap__state">запланировано</span>
+        </li>
+        <li>
+          <span class="roadmap__num">06</span>
+          <div><h3>Cross-platform Ecosystem</h3><p>Мобильные клиенты, облачная инфраструктура и каталог плагинов.</p></div>
+          <span class="roadmap__state">запланировано</span>
+        </li>
+      </ol>
+    </section>
+
+    <section id="faq" class="section wrap" aria-labelledby="faq-title">
+      <div class="section-head">
+        <p class="section-num">08</p>
+        <div>
+          <h2 id="faq-title">Вопросы до первого релиза</h2>
+          <p class="section-intro">Коротко о том, что обычно спрашивают, когда видят описание проекта впервые.</p>
+        </div>
+      </div>
+
+      <dl class="faq">
+        <div class="faq__item">
+          <dt class="faq__num">01</dt>
+          <dt>Это ещё один голосовой помощник?</dt>
+          <dd>Нет. Ассистент — результат настройки платформы, а не готовый продукт с фиксированным набором команд. Выбираете модель, интерфейс и сценарии вы, а не разработчик «по умолчанию».</dd>
+        </div>
+        <div class="faq__item">
+          <dt class="faq__num">02</dt>
+          <dt>Где скачать и когда будет релиз?</dt>
+          <dd>Проект находится на стадии проектирования: рабочего кода пока нет. Публикация ядра планируется вместе с первым этапом — базовым приложением для Windows и Linux. Пока здесь описано <a href="#device">устройство</a> и порядок работ.</dd>
+        </div>
+        <div class="faq__item">
+          <dt class="faq__num">03</dt>
+          <dt>Нужны ли облако и аккаунт?</dt>
+          <dd>Нет. Базовая версия работает локально и не требует регистрации. Облачные модели — опция для задач, которым не хватает местных ресурсов, а не обязательное условие.</dd>
+        </div>
+        <div class="faq__item">
+          <dt class="faq__num">04</dt>
+          <dt>Какие модели ИИ поддерживаются?</dt>
+          <dd>Ядро не привязано к конкретной модели. Предусмотрены локальные runtime (Ollama, llama.cpp), внешние API и гибридный режим с выбором контура под тип задачи.</dd>
+        </div>
+        <div class="faq__item">
+          <dt class="faq__num">05</dt>
+          <dt>Насколько безопасно пускать ИИ к системе?</dt>
+          <dd>Минимальные разрешения, изоляция плагинов, подтверждение опасных действий и журнал операций — требования к архитектуре, а не гарантия. До аудита и стабильного релиза относится к нему соответственно.</dd>
+        </div>
+        <div class="faq__item">
+          <dt class="faq__num">06</dt>
+          <dt>Почему не обёртка над Алисой, Siri или Google?</dt>
+          <dd>Они закрыты и дают готовый набор возможностей. Цель проекта — единый слой поверх устройств и сервисов разных производителей, который остаётся под контролем пользователя.</dd>
+        </div>
+        <div class="faq__item">
+          <dt class="faq__num">07</dt>
+          <dt>Можно ли продавать свои плагины?</dt>
+          <dd>Да. В планах каталог расширений с коммерческим распространением. Инструменты для этого появятся вместе с открытым SDK на третьем этапе.</dd>
+        </div>
+        <div class="faq__item">
+          <dt class="faq__num">08</dt>
+          <dt>Как участвовать, если кода ещё нет?</dt>
+          <dd>Обсуждать архитектуру, предлагать адаптеры и сценарии, помогать с локализацией и тестами. Каналы для этого появятся вместе с публичным репозиторием.</dd>
+        </div>
+      </dl>
+    </section>
+
+    <section id="join" class="section wrap join" aria-labelledby="join-title">
+      <div class="section-head">
+        <p class="section-num">09</p>
+        <div>
+          <h2 id="join-title">Издания и участие</h2>
+          <p class="section-intro">Open Core: база открыта и бесплатна, дополнительные возможности обеспечивают развитие проекта.</p>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table class="data-table data-table--editions">
+          <thead>
+            <tr><th scope="col">Издание</th><th scope="col">Что входит</th><th scope="col">Доступ</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Community</td><td>Открытый код, локальный запуск, базовые интеграции и расширения</td><td>базовая версия</td></tr>
+            <tr><td>Cloud</td><td>Удалённое взаимодействие с устройствами, синхронизация, облачные модели</td><td>позже</td></tr>
+            <tr><td>Enterprise</td><td>Централизованное управление, расширенная безопасность, поддержка</td><td>позже</td></tr>
+            <tr><td>Plugin Marketplace</td><td>Публикация и коммерческое распространение расширений</td><td>после SDK</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 class="join__heading">Проект открыт не только кодом.</h2>
+      <p class="join__text">Идеи, интеграции и сценарии полезнее, когда ими делятся. Публичный репозиторий и каналы обсуждения появятся вместе с первым релизом — пока полное описание проекта собрано на этой странице.</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <span>Universal AI Assistant</span>
+      <span>Открыто · Локально · Расширяемо</span>
+      <span>Выпуск 01 / 2026</span>
+    </div>
+  </footer>
+</body>
+</html>
